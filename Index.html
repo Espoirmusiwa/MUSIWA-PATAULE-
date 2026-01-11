@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Plateforme de Prêt Télécom</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:0;
+            background: #f4f4f4;
+            display:flex;
+            flex-direction:column;
+            min-height:100vh;
+        }
+
+        header {
+            background: #0a3cff;
+            color:white;
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        header h1 {
+            margin:0;
+            font-size:2rem;
+        }
+
+        header p {
+            margin:10px 0 0;
+            font-size:1rem;
+        }
+
+        .hero {
+            flex:1;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+            text-align:center;
+        }
+
+        .hero h2 {
+            font-size:1.5rem;
+            margin-bottom:15px;
+        }
+
+        .hero p {
+            font-size:1rem;
+            margin-bottom:25px;
+            max-width:400px;
+        }
+
+        .actions {
+            display:flex;
+            flex-direction:column;
+            width:90%;
+            max-width:250px;
+        }
+
+        .btn {
+            padding:12px 0;
+            margin:10px 0;
+            background:#0a3cff;
+            color:white;
+            text-decoration:none;
+            text-align:center;
+            border-radius:5px;
+            font-size:1rem;
+            cursor:pointer;
+            border:none;
+        }
+
+        .btn:hover { background:#062ab3; }
+
+        footer {
+            background:#222;
+            color:white;
+            padding:15px 0;
+            text-align:center;
+        }
+
+        @media (max-width:500px) {
+            header h1 { font-size:1.5rem; }
+            .hero h2 { font-size:1.2rem; }
+            .hero p { font-size:0.95rem; }
+            .btn { font-size:0.95rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Plateforme de Prêt Télécom</h1>
+    <p>Recevez vos Méga, Unités ou Minutes instantanément !</p>
+</header>
+
+<div class="hero">
+    <h2>Besoin de rester connecté ?</h2>
+    <p>Ne soyez jamais à court de Méga, Unités ou Minutes. Notre plateforme vous permet d’emprunter rapidement et de rester en ligne avec vos proches et vos activités préférées. Inscrivez-vous maintenant et profitez d’un service simple, rapide et sécurisé !</p>
+
+    <div class="actions">
+        <a href="inscription.html" class="btn">S'inscrire</a>
+        <a href="connexion.html" class="btn">Se connecter</a>
+    </div>
+</div>
+
+<footer>
+    © 2026 – Plateforme Télécom
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            margin:0;
+            padding:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+        }
+
+        .form-container {
+            background:white;
+            width:90%;
+            max-width:400px;
+            padding:25px;
+            border-radius:8px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            box-sizing:border-box;
+        }
+
+        h2 { margin-bottom:20px; text-align:center; }
+
+        input {
+            width:100%;
+            padding:12px;
+            margin-bottom:15px;
+            box-sizing:border-box;
+            font-size:1rem;
+        }
+
+        button {
+            width:100%;
+            padding:12px;
+            background:#0a3cff;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:1rem;
+        }
+
+        button:hover { background:#062ab3; }
+
+        a {
+            display:block;
+            color:#0a3cff;
+            text-decoration:none;
+            margin-top:15px;
+            text-align:center;
+            font-size:0.95rem;
+        }
+
+        @media (max-width: 500px) {
+            .form-container {
+                padding:20px;
+            }
+            input, button {
+                font-size:0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Connexion</h2>
+
+    <form onsubmit="connexionUtilisateur(event)">
+        <input type="tel" id="telephone" placeholder="Numéro de téléphone" required>
+        <input type="password" id="password" placeholder="Mot de passe" required>
+        <button type="submit">Se connecter</button>
+    </form>
+
+    <a href="inscription.html">Pas encore de compte ? S'inscrire</a>
+</div>
+
+<script>
+function connexionUtilisateur(event) {
+    event.preventDefault();
+
+    const telephone = document.getElementById("telephone").value;
+    const password = document.getElementById("password").value;
+
+    // Récupération des données locales
+    const telephoneStocke = localStorage.getItem("telephone");
+    // Pour simplifier, on accepte n'importe quel mot de passe (optionnel : on peut stocker le password)
+    
+    if (telephoneStocke && telephone === telephoneStocke) {
+        // Connexion réussie
+        alert("Connexion réussie !");
+        window.location.href = "dashboard.html";
+    } else {
+        alert("Numéro de téléphone ou mot de passe incorrect !");
+    }
+}
+</script>
+
+</body>
+</html>
